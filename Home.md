@@ -14,6 +14,8 @@ This website team follows [user-centered development practices](http://en.wikipe
 
 [Version 0](https://18f.gsa.gov/dashboard/) of the dashboard launched in mid-2014 in response to a repeated request to have a central place to track 18F projects from start to completion. Since then, we've learned more about what people expect from such a dashboard and an official Version 1 is now under planning and development.
 
+Right now, we know much more about internal dashboard user needs than external user dashboard needs. As such, design solutions to meet internal needs are less risky than those we imagine will meet external user needs. Research priority, then, is on external users.
+
 You can track our overall development and design progress by viewing [open issues](https://github.com/18F/dashboard/issues). We archive learnings from each usability sprint in the [research branch of this repo](https://github.com/18F/dashboard/tree/research). Any memos on broader user experience research will be in that research folder as well.
 
 ### Participating in dashboard development
