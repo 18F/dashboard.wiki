@@ -1,6 +1,10 @@
 ### Hypotheses
 
+Right now, these are organized more by what research/notes doc they came from rather than any priority order or level of granularity. The dashboard team should go over these as a group because I bet there are more/different versions in team members' heads! --MHz
+
 #### Office tool integration / project pages
+
+Note: more specific features that might solve these needs are in this [summary](https://github.com/18F/dashboard/blob/research/research/version-zero_research/transparency-sprint.md). Maybe these also need to be turned into hypotheses.
 
 - **We believe that:** clarity into what projects 18f is currently working on, the status of those projects, what projects are being considered, and the financial health of the organization     
 **Will:** provide line employees a better understanding of the “business” of 18f, be empowered with information about project opportunities when speaking with their colleagues and supervisors, and have to expend less effort to get answers to questions about 18f’s operations    
