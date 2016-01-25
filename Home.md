@@ -6,7 +6,7 @@ This website team follows [user-centered development practices](http://en.wikipe
 
 ### Key documents
 
-- [Problem statement](#)
+- [Problem statement](https://github.com/18F/dashboard/wiki/Problem-Statement)
 - [Project hypotheses](#)
 - [Research branch](https://github.com/18F/dashboard/tree/research)
 
