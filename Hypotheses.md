@@ -1,5 +1,31 @@
 ### Hypotheses
 
+#### Office tool integration / project pages
+
+- **We believe that:** clarity into what projects 18f is currently working on, the status of those projects, what projects are being considered, and the financial health of the organization     
+**Will:** provide line employees a better understanding of the “business” of 18f, be empowered with information about project opportunities when speaking with their colleagues and supervisors, and have to expend less effort to get answers to questions about 18f’s operations    
+**We will know we are right when:** _TBD_
+
+- **We believe that:** providing the employees who manage the line employees (for instance, the head of the engineering team) need up-to-date and on-demand insight into the names and types of projects their teams are working on in order to ensure their team is neither under- or over-worked, and the type of work they are doing aligns with interests and skill sets   
+**Will:** ensure that these teammates no longer have parse through duplicate and/or non-standardized records; instead this information would be standardized across applications    
+**We will know we are right when:** line managers report easy access to this information
+
+- **We believe that:** providing project and product managers accurate and easy access to information about the money and people supplied to their project or product on a regular basis    
+**Will:** ensure that these teammates no longer have parse through duplicate and/or non-standardized records; instead this information would be standardized across applications    
+**We will know we are right when:** PMs report easy access to this information
+
+- **We believe that:** integrating dashboard product updates with tools PMs already use (trello, waffle, github, slack)   
+**Will:** make it easier to keep a central dashboard up to date   
+**We will know we are right when:** information on the dashboard is current
+
+- **We believe that:** using the dashboard as the place for monthly updates to partners (as per our IAA process)   
+**Will:** make it easier to keep a central dashboard up to date, and further encourage the habit of going to the dashboard for all project information   
+**We will know we are right when:** information on the dashboard is current and partners report easily funding relevant and useful information there
+
+- **We believe that:** using the dashboard as the place for monthly updates to partners (as per our IAA process)   
+**Will:** make it easier to keep a central dashboard up to date, and further encourage the habit of going to the dashboard for all project information   
+**We will know we are right when:** information on the dashboard is current and partners report easily funding relevant and useful information there
+
 
 #### Reusable tools
 
