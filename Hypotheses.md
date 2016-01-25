@@ -26,10 +26,6 @@ Note: more specific features that might solve these needs are in this [summary](
 **Will:** make it easier to keep a central dashboard up to date, and further encourage the habit of going to the dashboard for all project information   
 **We will know we are right when:** information on the dashboard is current and partners report easily funding relevant and useful information there
 
-- **We believe that:** using the dashboard as the place for monthly updates to partners (as per our IAA process)   
-**Will:** make it easier to keep a central dashboard up to date, and further encourage the habit of going to the dashboard for all project information   
-**We will know we are right when:** information on the dashboard is current and partners report easily funding relevant and useful information there
-
 
 #### Reusable tools
 
