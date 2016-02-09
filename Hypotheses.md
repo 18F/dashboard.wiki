@@ -2,11 +2,11 @@
 
 Right now, these are organized more by what research/notes doc they came from rather than any priority order or level of granularity. The dashboard team should go over these as a group because I bet there are more/different versions in team members' heads! --MHz
 
-#### Office tool integration / project pages
+#### Project pages
 
 Note: more specific features that might solve these needs are in this [summary](https://github.com/18F/dashboard/blob/research/research/version-zero_research/transparency-sprint.md). Maybe these also need to be turned into hypotheses.
 
-- **We believe that:** clarity into what projects 18f is currently working on, the status of those projects, and the impact of the organization
+- **We believe that:** clarity into what projects 18f is currently working on, the status of those projects, and the impact of the organization  
 **Will:** provide line employees a better understanding of the “business” of 18f, be empowered with information about project opportunities when speaking with their colleagues and supervisors and have to expend less effort to get answers to questions about 18f’s operations    
 **We will know we are right when:** 
   * people will stop dropping into #dashboard complaining
@@ -17,9 +17,9 @@ Note: more specific features that might solve these needs are in this [summary](
   * someone shares a dashboard link on social media 
   * candidates talk about how the dashboard helps them understand 18F projects and what they learn is accurate
 
-- **We believe that:** providing project and product managers accurate and easy access to information about the money and people supplied to their project or product on a regular basis    
+- **We believe that:** providing project and product managers accurate and easy access to reporting their project status in a public way    
 **Will:** ensure that these teammates no longer have parse through duplicate and/or non-standardized records; instead this information would be standardized across applications    
-**We will know we are right when:** PMs report easy access to this information
+**We will know we are right when:** PMs send their dashboard page to current and prospective agency partners
 
 - **We believe that:** integrating dashboard product updates with tools PMs already use (trello, waffle, github, slack)   
 **Will:** make it easier to keep a central dashboard up to date   
