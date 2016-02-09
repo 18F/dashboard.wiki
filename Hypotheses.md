@@ -6,13 +6,16 @@ Right now, these are organized more by what research/notes doc they came from ra
 
 Note: more specific features that might solve these needs are in this [summary](https://github.com/18F/dashboard/blob/research/research/version-zero_research/transparency-sprint.md). Maybe these also need to be turned into hypotheses.
 
-- **We believe that:** clarity into what projects 18f is currently working on, the status of those projects, what projects are being considered, and the financial health of the organization     
-**Will:** provide line employees a better understanding of the “business” of 18f, be empowered with information about project opportunities when speaking with their colleagues and supervisors, and have to expend less effort to get answers to questions about 18f’s operations    
-**We will know we are right when:** _TBD_
-
-- **We believe that:** providing the employees who manage the line employees (for instance, the head of the engineering team) need up-to-date and on-demand insight into the names and types of projects their teams are working on in order to ensure their team is neither under- or over-worked, and the type of work they are doing aligns with interests and skill sets   
-**Will:** ensure that these teammates no longer have parse through duplicate and/or non-standardized records; instead this information would be standardized across applications    
-**We will know we are right when:** line managers report easy access to this information
+- **We believe that:** clarity into what projects 18f is currently working on, the status of those projects, and the impact of the organization
+**Will:** provide line employees a better understanding of the “business” of 18f, be empowered with information about project opportunities when speaking with their colleagues and supervisors and have to expend less effort to get answers to questions about 18f’s operations    
+**We will know we are right when:** 
+  * people will stop dropping into #dashboard complaining
+  * stop getting calls from journalists confused about where to find information about what kinds of projects we're working, stories include projects we are actually working on that we would want them to highlight
+  * project-intake team has better quality requests 
+  * open source contributors will contribute to projects that are active and will respond to their help
+  * we hear from staff that they are confident in Dashboard information, when preparing for speaking engagements
+  * someone shares a dashboard link on social media 
+  * candidates talk about how the dashboard helps them understand 18F projects and what they learn is accurate
 
 - **We believe that:** providing project and product managers accurate and easy access to information about the money and people supplied to their project or product on a regular basis    
 **Will:** ensure that these teammates no longer have parse through duplicate and/or non-standardized records; instead this information would be standardized across applications    
@@ -55,3 +58,6 @@ Note: more specific features that might solve these needs are in this [summary](
 - **We believe that:** resolving issues identified by our metrics   
 **Will:** ensure code quality; improve the team’s ability to deliver features quickly and at high-quality; ensure sustainable development velocity   
 **We will know we are right when:** the team expresses confidence in making changes to code
+
+
+
