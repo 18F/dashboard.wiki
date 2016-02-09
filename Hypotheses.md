@@ -12,7 +12,6 @@ Note: more specific features that might solve these needs are in this [summary](
   * people will stop dropping into #dashboard complaining
   * stop getting calls from journalists confused about where to find information about what kinds of projects we're working, stories include projects we are actually working on that we would want them to highlight
   * project-intake team has better quality requests 
-  * open source contributors will contribute to projects that are active and will respond to their help
   * we hear from staff that they are confident in Dashboard information, when preparing for speaking engagements
   * someone shares a dashboard link on social media 
   * candidates talk about how the dashboard helps them understand 18F projects and what they learn is accurate
@@ -32,13 +31,15 @@ Note: more specific features that might solve these needs are in this [summary](
 
 #### Reusable tools
 
+  * open source contributors will contribute to projects that are active and will respond to their help
+
 - **We believe that** many of the tools we build  
 **Will** be really useful for people who work at a variety of organizations   
-**We will know that we are right when** _TBD_
+**We will know that we are right when** forks increase, people report that they are using our work (they email us, social media mentions increase, we ask them)
 
-- **We believe that** surfacing those tools, writing about them more, and identifying the parts of our work that are generic  
-**Will** _TBD_  
-**We will know that we are right when** _TBD_
+- **We believe that** surfacing our reusable tools, writing about them more, and identifying the parts of our work that are reusable  
+**Will** develop more business opportunities, increase open source contribution, and create more awareness of our work
+**We will know that we are right when** forks increase, people report that they are using our work (they email us, social media mentions increase, we ask them)
 
 - **We believe that** decoupling them from the applications we developed them for   
 **Will** make it easier for others to reuse them   
