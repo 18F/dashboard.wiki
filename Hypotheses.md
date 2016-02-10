@@ -18,9 +18,9 @@
 **Will:** allow potential new hires to understand our work better and hopefully attract people who are good fits for the org, and screen out people who would not be good fits  
 **We will know we are right when:** new hires say that what they understood about 18F before they applied turned about to be true
 
-- **We believe that** many of the tools we build  
-**Will** be really useful for people who work at a variety of organizations   
-**We will know that we are right when** forks increase, people report that they are using our work (they email us, social media mentions increase, we ask them)
+- **We believe that:** many of the tools we build  
+**Will:** be really useful for people who work at a variety of organizations   
+**We will know that we are right when:** forks increase, people report that they are using our work (they email us, social media mentions increase, we ask them)
 
 - **We believe that:** surfacing our reusable tools, writing about them more, and identifying the parts of our work that are reusable  
 **Will:** develop more business opportunities, increase open source contribution, and create more awareness of our work  
