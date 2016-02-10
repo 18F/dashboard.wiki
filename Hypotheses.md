@@ -26,16 +26,16 @@
 **Will:** develop more business opportunities, increase open source contribution, and create more awareness of our work  
 **We will know that we are right:** when forks increase, people report that they are using our work (they email us, social media mentions increase, we ask them)
 
-- **We believe that:** providing a way for other government offices who want to work with 18F to help them understand what we're working on
-**Will:** provide way to scope the work that we do and don't (these are the kinds of projects you should approach 18F with)
+- **We believe that:** providing a way for other government offices who want to work with 18F to help them understand what we're working on  
+**Will:** provide way to scope the work that we do and don't (these are the kinds of projects you should approach 18F with)  
 **We will know we are right when:** intake and inquiries email address field fewer requests for help on things we don't actually do
 
-- **We believe that:** providing a way for other government offices who want to work with 18F examples of other agencies being successful
-**Will:** help agencies socialize working with 18F and/or using methods we've used  
+- **We believe that:** providing a way for other government offices who want to work with 18F examples of other agencies being successful  
+**Will:** help agencies socialize working with 18F and/or using methods we've used   
 **We will know we are right when:** intake and our inquiries email address field fewer requests for help on things we don't actually do; we see fewer people asking the same kinds of questions on the listservs (ie, 'how do I do X?,' but actually we have a guide on X)
 
-- **We believe that:** humanizing the work that we do
-**Will:** make it clear that there are people who deeply care about this stuff that are behind all of it, which in turn will help make what 18F more widely understood and hopefully supported
+- **We believe that:** humanizing the work that we do  
+**Will:** make it clear that there are people who deeply care about this stuff that are behind all of it, which in turn will help make what 18F more widely understood and hopefully supported  
 **We will know we are right when:** user research reveals we're on the right path
 
 
