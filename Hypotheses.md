@@ -38,12 +38,12 @@
 **Will:** make it clear that there are people who deeply care about this stuff that are behind all of it, which in turn will help make what 18F more widely understood and hopefully supported  
 **We will know we are right when:** user research reveals we're on the right path
 
-
-## Still needs v1 review from the team
-
 - **We believe that:** providing project and product managers accurate and easy access to reporting their project status in a public way    
-**Will:** ensure that these teammates no longer have parse through duplicate and/or non-standardized records; instead this information would be standardized across applications    
+**Will:** ensure that these teammates no longer have parse through duplicate and/or non-standardized records; instead this information would be standardized across our work    
 **We will know we are right when:** PMs send their dashboard page to current and prospective agency partners
+
+
+### Still needs review from the team
 
 - **We believe that:** integrating dashboard product updates with tools PMs already use (trello, waffle, github, slack)   
 **Will:** make it easier to keep a central dashboard up to date   
