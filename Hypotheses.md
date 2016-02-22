@@ -38,6 +38,10 @@
 **Will:** make it clear that there are people who deeply care about this stuff that are behind all of it, which in turn will help make what 18F more widely understood and hopefully supported  
 **We will know we are right when:** user research reveals we're on the right path
 
+- **We believe that:** surfacing team values, such as our commitment to diversity/inclusion; open source; agile; user-centered design; data-driven decision making (the things that we don't really compromise on when we take on new projects) 
+**Will:** give us a single, canonical source for how we talk about our values  
+**We will know we are right when:** we can answer questions about our values more readily; in the long term, we start seeing our work and our organization better-represented in the press and outside our own team; questions about 18F will change from basic to more nuanced because the basics will be clear; see a change in behavior around blogging (if we already have basic ideas surfaced really high on the site, people can focus on different things on the blog)
+
 - **We believe that:** providing project and product managers accurate and easy access to reporting their project status in a public way    
 **Will:** ensure that these teammates no longer have parse through duplicate and/or non-standardized records; instead this information would be standardized across our work    
 **We will know we are right when:** PMs send their dashboard page to current and prospective agency partners
